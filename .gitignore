@@ -1,0 +1,17 @@
+# Disk images, database dumps and VM disks (large and contain secrets)
+images/
+*.img
+*.img.gz
+*.vdi
+*.sql
+*.size
+
+# SSH keys and internship task material
+Task/
+*.ppk
+*private*
+
+# Documentation and screenshots are submitted separately (not public)
+docs/
+server-info.txt
+fingerprint.txt

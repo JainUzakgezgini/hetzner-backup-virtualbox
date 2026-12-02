@@ -1,0 +1,2 @@
+# Keep Linux line endings in scripts so they run in Git Bash
+*.sh text eol=lf
